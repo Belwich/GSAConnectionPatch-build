@@ -1,0 +1,1 @@
+{ Filter = { Mode = Any; Bundles = ( "com.apple.AuthKit", "com.apple.AppleIDAuthSupport" ); Executables = ( "akd", "itunesstored" ); }; }
